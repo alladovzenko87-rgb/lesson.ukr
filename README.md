@@ -4,3 +4,4 @@
 - [І та ІІ дієвідміни дієслів — інтерактивний урок](ukr_mova_7_persha_druha_diievidminy.html)
 
 Сторінки публікуються через GitHub Pages після ввімкнення Pages у налаштуваннях репозиторію (гілка `main`, папка `/root`).
+- [Валентин Чемерис «Вітька + Галя» — характеристика героїв](ukr_lit_7_chemeris_vitka_halia_character.html)
